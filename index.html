@@ -11,6 +11,7 @@
     <meta property="og:description" content="A career spent designing AdTech products and infrastructure.">
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://bingham.is/">
+    <link rel="canonical" href="https://bingham.is/">
     <meta property="og:image" content="https://bingham.is/images/og.png">
     <meta name="twitter:card" content="summary_large_image">
 
@@ -166,8 +167,17 @@
       if (on) { p.style.animation = 'none'; p.offsetHeight; p.style.animation = ''; }
     });
   };
-  tabs.forEach(t => t.addEventListener('click', () => { history.replaceState(null, '', '#' + t.dataset.tab); show(t.dataset.tab); }));
-  show(location.hash.slice(1));
+  // Each section has its own URL: /woodworking/, /development/, /professional/.
+  // Old #hash links still work.
+  const web = /^https?:$/.test(location.protocol);
+  const fromUrl = () => location.hash.slice(1) || location.pathname.split('/').filter(Boolean)[0] || document.documentElement.dataset.tab || '';
+  tabs.forEach(t => t.addEventListener('click', () => {
+    const name = t.dataset.tab;
+    if (web) history.pushState(null, '', '/' + name + '/'); else history.replaceState(null, '', '#' + name);
+    show(name);
+  }));
+  addEventListener('popstate', () => show(fromUrl()));
+  show(fromUrl());
 })();
 </script>
 
