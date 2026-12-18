@@ -56,6 +56,8 @@ h2 { font-size:clamp(36px, 5.5vw, 56px); letter-spacing:-.03em; margin:0; line-h
 .xp li { display:grid; grid-template-columns:200px 1fr; gap:24px; padding:22px 0; border-top:1px solid var(--line); }
 .xp b { display:block; font-size:19px; }
 .xp small { color:var(--muted); font-size:15px; }
+.xp .acq { display:inline-block; margin:4px 0 6px; padding:3px 10px; border-radius:999px; background:#fde8e8; color:var(--red); font-size:13px; font-weight:600; }
+.xp small { display:block; }
 .xp p { margin:0; color:var(--muted); font-size:17px; line-height:1.45; }
 .xp p strong { color:var(--ink); font-weight:600; }
 
