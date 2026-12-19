@@ -199,3 +199,25 @@
 /* Lighter text: headline-only tile captions */
 .guide .tile p { font-size:19px; }
 .guide .tile p b { font-weight:600; }
+/* Left-aligned halves */
+.guide .pk-top .hero, .guide .pk-top .mac { text-align:left; }
+.guide .pk-top .hero .lede, .guide .pk-top .mac .lede { margin-left:0; margin-right:0; }
+.guide .pk-top .dev { margin-left:0; }
+@media (min-width:640px) {
+  .guide .pk-top .hero { padding-left:max(24px, calc(50vw - 516px)); }
+  .guide .pk-top .mac { padding-right:max(24px, calc(50vw - 516px)); }
+}
+/* Hero halves as rounded, inset cards */
+.guide .pk-top { max-width:1080px; margin:0 auto; padding:0 24px; gap:20px; }
+.guide .pk-top .hero, .guide .pk-top .mac { border-radius:28px; overflow:hidden; }
+.guide .pk-top .hero { background:var(--soft); }
+.guide .pk-top + section { border-top:0; }
+@media (min-width:640px) {
+  .guide .pk-top .hero { padding:48px 40px 40px; }
+  .guide .pk-top .mac { padding:48px 40px 0; }
+  .guide .pk-top .desk { border-radius:20px 20px 0 0; }
+}
+@media (max-width:639px) { .guide .pk-top { display:grid; gap:16px; } .guide .pk-top .hero { padding:40px 24px; } }
+.guide .pk-top .dev .photo { mix-blend-mode:multiply; }
+@media (max-width:639px) { .guide .pk-top { grid-template-columns:minmax(0,1fr); } .guide .pk-top .mac { padding:40px 20px 0; } .guide .pk-top .desk { height:560px; border-radius:20px 20px 0 0; } }
+.guide .pk-top .dev { background:var(--soft); max-width:100%; }
