@@ -155,7 +155,7 @@
 .guide .setup-note { color:#6e6e73; font-size:13px; margin:28px 0 0; }
 
 /* Fit inside the homepage */
-.guide { width:100vw; margin:56px calc(50% - 50vw) 0; text-align:left; }
+.guide { width:100vw; margin:24px calc(50% - 50vw) 0; text-align:left; }
 .guide .hero { text-align:center; }
 .guide .hero .dev .photo { aspect-ratio:auto; }
 .guide section { scroll-margin-top:64px; }
@@ -191,3 +191,5 @@
 }
 .guide .pk-top .hero > p.eyebrow { font-size:17px; font-weight:600; margin:0 0 8px; animation:none; }
 .guide .pk-top .hero > p.lede { font-weight:400; color:var(--muted); line-height:1.42; }
+#development.panel { padding-top:40px; padding-bottom:0; }
+@media (min-width:640px) { .guide .pk-top .hero, .guide .pk-top .mac { padding-top:40px; } }
