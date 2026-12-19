@@ -17,7 +17,7 @@ html[data-theme] .guide .mac { background:var(--soft); color:var(--ink); }
 html[data-theme] .guide .mac h2 { color:var(--ink); }
 html[data-theme] .guide .mac .lede { color:var(--muted); }
 
-html[data-theme="quiet"] { --accent:#6e6e73; --chip:#3a3a3c; --pill-bg:#e3e3e8; --pill-fg:#1d1d1f;
+html[data-theme="quiet"] { --accent:#6e6e73; --chip:#3a3a3c; --pill-bg:var(--red); --pill-fg:#fff;
   --btn-bg:#1d1d1f; --btn-fg:#fff; --btn-hover:#3a3a3c; --acq-bg:#f0f0f3; }
 html[data-theme="blue"] { --accent:#0071e3; --chip:#0071e3; --pill-bg:#0071e3; --pill-fg:#fff;
   --btn-bg:#0071e3; --btn-fg:#fff; --btn-hover:#0058b0; --acq-bg:#e8f1fd; }
