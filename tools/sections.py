@@ -16,7 +16,7 @@ sections = {
 for slug, label in sections.items():
     url = f"https://bingham.is/{slug}/"
     page = (src
-        .replace('<html lang="en">', f'<html lang="en" data-tab="{slug}">', 1)
+        .replace('<html lang="en"', f'<html lang="en" data-tab="{slug}"', 1)
         .replace('<head>', '<head>\n    <base href="/">', 1)
         .replace('<title>Christian Bingham.</title>', f'<title>Christian Bingham. {label}</title>', 1)
         .replace('<meta property="og:url" content="https://bingham.is/">', f'<meta property="og:url" content="{url}">', 1)
