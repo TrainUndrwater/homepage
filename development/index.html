@@ -22,7 +22,7 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;800&display=swap">
     <link rel="stylesheet" href="./style.css?v=10">
-    <link rel="stylesheet" href="./puffs.css?v=7">
+    <link rel="stylesheet" href="./puffs.css?v=8">
 
     <script type="application/ld+json">
     {
@@ -104,6 +104,7 @@
     <div class="pk-intro">
       <p class="eyebrow">What I’m building</p>
       <h2>I'm building an open source hardware AI agent.</h2>
+      <div class="pk-pills"><a href="#development" data-go="pk-mac">Mac</a><a href="#development" data-go="pk-software">Software</a><a href="#development" data-go="pk-music">Music</a><a href="#development" data-go="pk-cameras">Cameras</a><a href="#development" data-go="pk-new">What’s new</a><a href="https://trainundrwater.github.io/puffs-keychain/guide.html#device" target="_blank" rel="noopener">Device</a><a href="https://trainundrwater.github.io/puffs-keychain/guide.html#how" target="_blank" rel="noopener">How it works</a><a href="https://trainundrwater.github.io/puffs-keychain/guide.html#start" target="_blank" rel="noopener">Getting started</a></div>
       <div class="actions">
         <a class="btn" href="https://trainundrwater.github.io/puffs-keychain/guide.html" target="_blank" rel="noopener">Read the full guide</a>
         <a class="btn ghost" href="https://github.com/TrainUndrwater/puffs-keychain" target="_blank" rel="noopener">View on GitHub</a>
@@ -118,7 +119,7 @@
   <div class="dev"><img loading="lazy" class="photo" src="images/puffs/g/01.webp" alt="The keychain: a round black screen in its case">
     <div class="glass"><img loading="lazy" src="images/puffs/monster.webp" alt=""><img loading="lazy" src="images/puffs/listening.webp" alt=""><img loading="lazy" src="images/puffs/g/02.webp" alt=""><img loading="lazy" src="images/puffs/g/03.webp" alt=""><img loading="lazy" src="images/puffs/g/04.webp" alt=""></div></div>
   
-  <div class="pills"><a href="#development" data-go="pk-mac">Mac</a><a href="#development" data-go="pk-software">Software</a><a href="#development" data-go="pk-music">Music</a><a href="#development" data-go="pk-cameras">Cameras</a><a href="#development" data-go="pk-new">What’s new</a><a href="https://trainundrwater.github.io/puffs-keychain/guide.html#device" target="_blank" rel="noopener">Device</a><a href="https://trainundrwater.github.io/puffs-keychain/guide.html#how" target="_blank" rel="noopener">How it works</a><a href="https://trainundrwater.github.io/puffs-keychain/guide.html#start" target="_blank" rel="noopener">Getting started</a></div>
+  
 </header>
 
 <section id="pk-mac" class="mac">
@@ -277,7 +278,7 @@ Used about 65 feet of solid white oak which I milled down. No nails or screws (j
     document.getElementById('lb-close').focus();
   };
   const lbDots = dots(stage, document.getElementById('lb-dots'), 'Photo');
-  document.querySelectorAll('.guide [data-go]').forEach(a => a.addEventListener('click', e => {
+  document.querySelectorAll('#development [data-go]').forEach(a => a.addEventListener('click', e => {
     e.preventDefault(); document.getElementById(a.dataset.go).scrollIntoView({ behavior: 'smooth' });
   }));
   const close = () => { lb.hidden = true; document.body.style.overflow = ''; last && last.focus(); };
