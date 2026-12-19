@@ -27,3 +27,7 @@ html[data-theme="walnut"] nav { background:rgba(251,248,243,.85); }
 html[data-theme="walnut"] .guide .hero { background:transparent; }
 html[data-theme] .guide .pk-top .hero .eyebrow { color:var(--accent); }
 html[data-theme="walnut"] .guide { background:transparent; }
+/* Mac card stays black, Apple-style */
+html[data-theme] .guide .pk-top .mac { background:#000; color:#f5f5f7; }
+html[data-theme] .guide .pk-top .mac h2 { color:#f5f5f7; }
+html[data-theme] .guide .pk-top .mac .lede { color:#a1a1a6; }
