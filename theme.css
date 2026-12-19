@@ -1,0 +1,29 @@
+/* Color themes. The name stays red in every theme. */
+html[data-theme] { --bg:#fff; }
+html[data-theme] body { background:var(--bg); }
+html[data-theme] .eyebrow, html[data-theme] .guide .eyebrow, html[data-theme] .guide .mac .eyebrow,
+html[data-theme] .pa-mac .mac, html[data-theme] .feature .eyebrow, html[data-theme] .card .meta { color:var(--accent); }
+html[data-theme] .pills button[aria-selected="true"] { background:var(--pill-bg); color:var(--pill-fg); }
+html[data-theme] .btn { background:var(--btn-bg); color:var(--btn-fg); }
+html[data-theme] .btn:hover { background:var(--btn-hover); }
+html[data-theme] .btn.ghost { background:var(--soft); color:var(--ink); }
+html[data-theme] .logo, html[data-theme] nav .cta { background:var(--chip); }
+html[data-theme] .xp .acq { background:var(--acq-bg); color:var(--accent); }
+html[data-theme] .dots button[aria-current="true"] { background:var(--chip); }
+/* No black bands */
+html[data-theme] .feature { background:var(--soft); color:var(--ink); }
+html[data-theme] .feature p { color:var(--muted); }
+html[data-theme] .guide .mac { background:var(--soft); color:var(--ink); }
+html[data-theme] .guide .mac h2 { color:var(--ink); }
+html[data-theme] .guide .mac .lede { color:var(--muted); }
+
+html[data-theme="quiet"] { --accent:#6e6e73; --chip:#3a3a3c; --pill-bg:#e3e3e8; --pill-fg:#1d1d1f;
+  --btn-bg:#1d1d1f; --btn-fg:#fff; --btn-hover:#3a3a3c; --acq-bg:#f0f0f3; }
+html[data-theme="blue"] { --accent:#0071e3; --chip:#0071e3; --pill-bg:#0071e3; --pill-fg:#fff;
+  --btn-bg:#0071e3; --btn-fg:#fff; --btn-hover:#0058b0; --acq-bg:#e8f1fd; }
+html[data-theme="walnut"] { --bg:#fbf8f3; --soft:#f2ebe1; --line:#e4dacb; --accent:#8a5a2b; --chip:#5c3b1c;
+  --pill-bg:#8a5a2b; --pill-fg:#fff; --btn-bg:#8a5a2b; --btn-fg:#fff; --btn-hover:#5c3b1c; --acq-bg:#f2e4d3; }
+html[data-theme="walnut"] nav { background:rgba(251,248,243,.85); }
+html[data-theme="walnut"] .guide .hero { background:transparent; }
+html[data-theme] .guide .pk-top .hero .eyebrow { color:var(--accent); }
+html[data-theme="walnut"] .guide { background:transparent; }
