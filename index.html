@@ -20,6 +20,7 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;800&display=swap">
     <link rel="stylesheet" href="./style.css?v=10">
+    <link rel="stylesheet" href="./puffs.css?v=1">
 
     <script type="application/ld+json">
     {
@@ -53,7 +54,7 @@
   <h1>Christian Bingham.</h1>
   <div class="pills" role="tablist" aria-label="Sections">
     <button role="tab" data-tab="woodworking" aria-selected="false">My woodworking</button>
-    <button role="tab" data-tab="development" aria-selected="false">My software</button>
+    <button role="tab" data-tab="development" aria-selected="false">My tech</button>
     <button role="tab" data-tab="professional" aria-selected="true">My career</button>
   </div>
 </header>
@@ -96,86 +97,64 @@
   </section>
 
   <!-- DEVELOPMENT -->
-  <!-- Puffs assets and copy from TrainUndrwater/puffs-keychain docs/guide.html (Software, Music, Cameras, What’s new) -->
+  <!-- Puffs section: HTML, CSS and images copied from TrainUndrwater/puffs-keychain docs/guide.html (hero through What’s new) -->
   <section class="panel" id="development" role="tabpanel" hidden>
-    <div class="pa">
-      <div>
-        <p class="eyebrow">My software</p>
-        <h2>An open source hardware project I'm building.</h2>
-        <p class="lede"><b>Puffs Keychain</b> is a little AI pal on your keys. Press once and ask for anything. Build it yourself from three off-the-shelf parts. It runs through your own Mac.</p>
-        <div class="actions">
-          <a class="btn" href="https://trainundrwater.github.io/puffs-keychain/guide.html" target="_blank" rel="noopener">Read the guide</a>
-          <a class="btn ghost" href="https://github.com/TrainUndrwater/puffs-keychain" target="_blank" rel="noopener">View on GitHub</a>
-          <a class="btn ghost" href="https://trainundrwater.github.io/puffs-keychain/guide.html#start" target="_blank" rel="noopener">Parts list (~$85)</a>
-        </div>
-      </div>
-      <div class="round big-screen">
-        <picture>
-          <source media="(prefers-reduced-motion: reduce)" srcset="images/puffs/monster-still.webp">
-          <img src="images/puffs/monster.webp" alt="Monster, one of the Puffs pals, grinning on the keychain's round screen" width="380" height="380">
-        </picture>
-      </div>
-      <div class="pa-mac">
-        <p class="mac">Puffs for Mac</p>
-        <h3>The brains live on your Mac.</h3>
-        <p class="pa-sub">A small menu bar app runs the Mac bridge. One look tells you Puffs is answering. One click restarts it.</p>
-        <img class="pb-mac" src="images/puffs/mac.jpg" alt="The Puffs bridge menu on a Mac beside the keychain showing the Zombie pal" loading="lazy" width="1400" height="1002">
+    <div class="pk-intro">
+      <p class="eyebrow">My tech</p>
+      <h2>An open source hardware project I'm building.</h2>
+      <div class="actions">
+        <a class="btn" href="https://trainundrwater.github.io/puffs-keychain/guide.html" target="_blank" rel="noopener">Read the full guide</a>
+        <a class="btn ghost" href="https://github.com/TrainUndrwater/puffs-keychain" target="_blank" rel="noopener">View on GitHub</a>
       </div>
     </div>
+    <div class="guide">
+<header class="hero">
+  <h1>Puffs Keychain</h1>
+  <p>A little AI pal on your keys.</p>
+  <div class="dev"><img loading="lazy" class="photo" src="images/puffs/g/01.webp" alt="The keychain: a round black screen in its case">
+    <div class="glass"><img loading="lazy" src="images/puffs/monster.webp" alt=""><img loading="lazy" src="images/puffs/listening.webp" alt=""><img loading="lazy" src="images/puffs/g/02.webp" alt=""><img loading="lazy" src="images/puffs/g/03.webp" alt=""><img loading="lazy" src="images/puffs/g/04.webp" alt=""></div></div>
+  <p class="sub">Press once and ask for anything. Build it yourself from three parts, and it runs through your own Mac.</p>
+  <div class="pills"><a href="#development" data-go="pk-mac">Mac</a><a href="#development" data-go="pk-software">Software</a><a href="#development" data-go="pk-music">Music</a><a href="#development" data-go="pk-cameras">Cameras</a><a href="#development" data-go="pk-new">What’s new</a><a href="https://trainundrwater.github.io/puffs-keychain/guide.html#device" target="_blank" rel="noopener">Device</a><a href="https://trainundrwater.github.io/puffs-keychain/guide.html#how" target="_blank" rel="noopener">How it works</a><a href="https://trainundrwater.github.io/puffs-keychain/guide.html#start" target="_blank" rel="noopener">Getting started</a></div>
+</header>
 
-    <div class="pg" id="puffs-software">
-      <p class="eyebrow">Software</p>
-      <h2>Your AI pal.<br>More personal. More helpful.</h2>
-      <p class="lede">Puffs runs on Claude through your Mac. It helps you get things done, remembers what matters to you, and hands off bigger stuff to your Mac.</p>
-    <div class="feats" role="list">
-      <div class="feat" role="listitem"><div class="round"><img src="images/puffs/listening.webp" alt="Listening" loading="lazy"></div><p><b>Just ask.</b> Press the side button or say “Hey Puff”, and it answers out loud.</p></div>
-      <div class="feat" role="listitem"><div class="round"><img src="images/puffs/memory.webp" alt="Saved to memory" loading="lazy"></div><p><b>Learns as you use it.</b> Tell it once and it remembers.</p></div>
-      <div class="feat" role="listitem"><div class="round"><img src="images/puffs/alerts.webp" alt="The Alerts list" loading="lazy"></div><p><b>Tells you what needs your attention.</b> Important emails, invites &amp; to-dos wait behind a small orange badge. Accept or decline an invite with a tap.</p></div>
-      <div class="feat" role="listitem"><div class="round"><img src="images/puffs/email.webp" alt="An email draft" loading="lazy"></div><p><b>Writes your emails.</b> In your style, saved as a draft. Edit it by voice right on the keychain, then send it yourself.</p></div>
-      <div class="feat" role="listitem"><div class="round"><img src="images/puffs/g/a-mac-job-working-on-it.png" alt="A Mac job, working on it" loading="lazy"></div><p><b>Sends big jobs to your Mac.</b> Research and plans run in the background.</p></div>
-      <div class="feat" role="listitem"><div class="round"><img src="images/puffs/g/weather-card.webp" alt="Weather card" loading="lazy"></div><p><b>The forecast, at a glance.</b> Hourly &amp; five-day preview.</p></div>
-      <div class="feat" role="listitem"><div class="silent"><img src="images/puffs/g/silent-glyph.png" alt="">Silent</div><p><b>Silent.</b> One tap turns off chimes &amp; spoken replies.</p></div>
-      <div class="feat" role="listitem"><div class="round dozing"><i></i></div><p><b>Naps, but still listens.</b> It dozes when you put it down and wakes when you need it.</p></div>
-      <div class="feat" role="listitem"><div class="round"><img src="images/puffs/g/dog.webp" alt="Dog" loading="lazy"></div><p><b>Great with kids.</b> Playful, patient, and honest that it’s an AI.</p></div>
-    </div>
-    <div class="dots feat-dots" aria-label="Software features"></div>
-    </div>
-    <div class="pg" id="puffs-music">
-      <p class="eyebrow">Music</p>
-      <h2>Control your music.<br>On every Sonos speaker.</h2>
-      <p class="lede">Puffs finds the Sonos speakers on your home Wi-Fi and controls them directly. No Sonos account, no sign-in, no cloud.</p>
-    <div class="feats two" role="list">
-      <div class="feat" role="listitem"><div class="round"><img src="images/puffs/g/now-playing.webp" alt="Now playing" loading="lazy"></div><p><b>Now playing.</b> When music is on, raise the keychain to see the song and its cover.</p></div>
-      <div class="feat" role="listitem"><div class="round"><img src="images/puffs/speakers.webp" alt="The Speakers list" loading="lazy"></div><p><b>Every room, any group.</b> Play in one room or group several, each with its own volume.</p></div>
-      <div class="feat" role="listitem"><div class="round"><img src="images/puffs/g/recently-played.webp" alt="Recently played" loading="lazy"></div><p><b>Recently played.</b> Tap to start it again on the same speakers. Apple Music &amp; Spotify, side by side.</p></div>
-      <div class="feat" role="listitem"><div class="round"><img src="images/puffs/g/music-controls.webp" alt="Music controls" loading="lazy"></div><p><b>Controls.</b> Play, skip, shuffle, repeat, and volume. Or just ask: “Hey Puff, play Debussy in the kitchen.”</p></div>
-    </div>
-    <div class="dots feat-dots" aria-label="Music features"></div>
-    </div>
-    <div class="pg" id="puffs-cameras">
-      <p class="eyebrow">Cameras</p>
-      <h2>Your Nest cameras.<br>Right on your keys.</h2>
-      <p class="lede">Puffs works with Google Nest cameras through Google Home. When one spots a person or a car, the keychain wakes and plays a short clip with one line on what happened. Faces are checked on your Mac and never leave it.</p>
-    <div class="feats two" role="list">
-      <div class="feat" role="listitem"><div class="round"><img src="images/puffs/nest.webp" alt="A Nest camera alert, full screen" loading="lazy"></div><p><b>Wakes up and shows you.</b> A short clip from your Nest camera plays full screen, with one line on what happened.</p></div>
-      <div class="feat" role="listitem"><div class="round"><img src="images/puffs/g/the-alerts-list-with-a-camera-alert.webp" alt="The Alerts list with a camera alert" loading="lazy"></div><p><b>Waits with your alerts.</b> Newest on top, and the thumbnail plays the clip. Tap it to see more.</p></div>
-      <div class="feat" role="listitem"><div class="round"><img src="images/puffs/g/a-camera-card-in-messages.webp" alt="A camera card in Messages" loading="lazy"></div><p><b>Says what happened.</b> Claude looks at the clip: a car pulling in, a UPS driver at the door. It never guesses who a person is.</p></div>
-      <div class="feat" role="listitem"><div class="round"><img src="images/puffs/g/telling-puffs-that-was-you.webp" alt="Telling Puffs that was you" loading="lazy"></div><p><b>Just tell it.</b> Say “that’s us” and it learns, so it won’t alert you next time. No wake-ups at night.</p></div>
-    </div>
-    <div class="dots feat-dots" aria-label="Cameras features"></div>
-      <p class="setup-note">Setup: Google’s Device Access for your Nest account, a one-time $5 fee paid to Google. Pictures come straight from the camera to your Mac.</p>
-    </div>
-    <div class="pg" id="puffs-new">
-      <p class="eyebrow">What’s new</p>
-      <h2>Feels like a phone.<br>Lasts like a watch.</h2>
-      <p class="lede">iOS-style screens that follow your finger, a haptic motor you can feel, and a screen that rests when you do.</p>
-    <div class="feats two" role="list">
-      <div class="feat" role="listitem"><div class="bigword"><b>Swipe</b><span>follows your finger</span></div><p><b>Pages follow your finger.</b> Drag right to go back with the last page sliding in underneath; short pages stretch and spring back.</p></div>
-      <div class="feat" role="listitem"><div class="bigword"><b>Turn</b><span>by turn</span></div><p><b>Talks like a call.</b> After each answer a chime plays, then it listens for you. It never listens over its own voice.</p></div>
-      <div class="feat" role="listitem"><div class="bigword"><b>Off</b><span>until you press</span></div><p><b>Never listening on its own.</b> The mic opens only when you press, tap or hold the button.</p></div>
-      <div class="feat" role="listitem"><div class="bigword"><b>iOS</b><span>Settings</span></div><p><b>Familiar Settings.</b> iOS-style lists, a Battery page, and a status bar whose battery fills with your charge.</p></div>
-    </div>
-    <div class="dots feat-dots" aria-label="What’s new features"></div>
+<section id="pk-mac" class="mac">
+  <p class="eyebrow">Puffs for Mac</p>
+  <h2>The brains live<br>on your Mac.</h2>
+  <p class="lede">A small menu bar app runs the Mac bridge. One look tells you Puffs is answering. One click restarts it.</p>
+  <div class="desk"><div class="bar"><span>Wi-Fi</span><span class="pf">Puffs</span><span>Fri 4:15 PM</span></div><div class="menu" aria-label="The Puffs menu bar app"><div class="mh"><div class="paw">🐾</div><div><b>Puffs bridge</b><span>Running since 6:42 AM · answering</span></div></div><div class="mk">Keychain: seen 12 s ago · battery 78%</div><div class="mb"><i>Stop</i><i class="p">Restart</i></div><div class="mg">FEATURES</div><div class="mbox"><div class="mrow"><span class="mi" style="background:#ff2d92"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2.5" y="6" width="14" height="12" rx="2.5"/><path d="M16.5 10.5l5-3v9l-5-3z"/></svg></span><div class="mt"><b>Camera alerts</b><span>4 cameras · last alert 4:12 PM</span></div><span class="chip">Pause 1 h</span><i class="sw on"></i></div><div class="mrow"><span class="mi" style="background:#0a84ff"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2.5" y="5" width="19" height="14" rx="2"/><path d="M3 6.5l9 6.5 9-6.5"/></svg></span><div class="mt"><b>Watching mail &amp; to-dos</b><span>Every 15 min · drafts only</span></div><i class="sw on"></i></div><div class="mrow"><span class="mi" style="background:#ff9f0a"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18V5l11-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="17" cy="16" r="3"/></svg></span><div class="mt"><b>Music (Sonos)</b><span>7 rooms</span></div><i class="sw on"></i></div><div class="mrow"><span class="mi" style="background:#8e8e93"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="13" rx="2"/><path d="M8 21h8M12 17v4"/></svg></span><div class="mt"><b>Mac jobs</b><span>Notes, calendar, web search</span></div><i class="sw on"></i></div><div class="mrow"><span class="mi" style="background:#30d158"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18"/></svg></span><div class="mt"><b>Away access</b><span>Reach Puffs off home Wi-Fi</span></div><i class="sw"></i></div></div><div class="mg">VOICE</div><div class="mbox"><div class="mrow"><span class="mi" style="background:#bf5af2"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="2.5" width="6" height="11" rx="3"/><path d="M5.5 11a6.5 6.5 0 0013 0M12 17.5V21"/></svg></span><div class="mt"><b>Kokoro</b><span>Chatterbox loaded · 3.1 GB</span></div><span class="chip">Free memory</span></div></div><div class="mf"><span>Open log</span><span>Open settings file</span><span>Quit</span></div></div><div class="kc"><div class="screen "><img loading="lazy" src="images/puffs/listening.webp" alt="The keychain, listening"></div></div></div>
+  <div class="macfacts"><p><b>A dot that tells you.</b> Green when it’s answering, orange while it starts, red if it’s stuck, grey when you stopped it.</p>
+  <p><b>Every feature, one switch.</b> Cameras, mail watching, Sonos, Mac jobs and away access. Pause cameras for an hour without a restart.</p>
+  <p><b>Starts with your Mac.</b> It runs the bridge at login and keeps it running. Stop means stopped until you press Start.</p></div>
+</section>
+
+<section id="pk-software"><div class="w">
+  <p class="eyebrow">Software</p>
+  <h2>Your AI pal.<br>More personal. More helpful.</h2>
+  <p class="lede">Puffs runs on Claude through your Mac. It helps you get things done, remembers what matters to you, and hands off bigger stuff to your Mac.</p>
+  <div class="grid"><div class="tile "><div class="vis"><div class="screen "><img loading="lazy" src="images/puffs/listening.webp" alt="Listening"></div></div><p><b>Just ask.</b> Press the side button or say “Hey Puff”, and it answers out loud.</p></div><div class="tile "><div class="vis"><div class="screen "><img loading="lazy" src="images/puffs/memory.webp" alt="Saved to memory"></div></div><p><b>Learns as you use it.</b> Tell it once and it remembers.</p></div><div class="tile "><div class="vis"><div class="screen "><img loading="lazy" src="images/puffs/alerts.webp" alt="The Alerts list"></div></div><p><b>Tells you what needs your attention.</b> Important emails, invites &amp; to-dos wait behind a small orange badge. Accept or decline an invite with a tap.</p></div><div class="tile "><div class="vis"><div class="screen "><img loading="lazy" src="images/puffs/email.webp" alt="An email draft"></div></div><p><b>Writes your emails.</b> In your style, saved as a draft. Edit it by voice right on the keychain, then send it yourself.</p></div><div class="tile "><div class="vis"><div class="screen "><img loading="lazy" src="images/puffs/g/05.png" alt="A Mac job, working on it"></div></div><p><b>Sends big jobs to your Mac.</b> Research and plans run in the background.</p></div><div class="tile "><div class="vis"><div class="screen "><img loading="lazy" src="images/puffs/g/02.webp" alt="Weather card"></div></div><p><b>The forecast, at a glance.</b> Hourly &amp; five-day preview.</p></div><div class="tile "><div class="vis"><div class="pill dark"><img loading="lazy" class="glyph" src="images/puffs/g/06.png" alt="">Silent</div></div><p><b>Silent.</b> One tap turns off chimes &amp; spoken replies.</p></div><div class="tile "><div class="vis"><div class="screen dot"><i></i></div></div><p><b>Naps, but still listens.</b> It dozes when you put it down and wakes when you need it.</p></div><div class="tile "><div class="vis"><div class="screen "><img loading="lazy" src="images/puffs/g/07.webp" alt="Dog"></div></div><p><b>Great with kids.</b> Playful, patient, and honest that it’s an AI.</p></div></div>
+</div></section>
+
+<section id="pk-music"><div class="w">
+  <p class="eyebrow">Music</p>
+  <h2>Control your music.<br>On every Sonos speaker.</h2>
+  <p class="lede">Puffs finds the Sonos speakers on your home Wi-Fi and controls them directly. No Sonos account, no sign-in, no cloud.</p>
+  <div class="grid four"><div class="tile "><div class="vis"><div class="screen "><img loading="lazy" src="images/puffs/g/04.webp" alt="Now playing"></div></div><p><b>Now playing.</b> When music is on, raise the keychain to see the song and its cover.</p></div><div class="tile "><div class="vis"><div class="screen "><img loading="lazy" src="images/puffs/speakers.webp" alt="The Speakers list"></div></div><p><b>Every room, any group.</b> Play in one room or group several, each with its own volume.</p></div><div class="tile "><div class="vis"><div class="screen "><img loading="lazy" src="images/puffs/g/08.webp" alt="Recently played"></div></div><p><b>Recently played.</b> Tap to start it again on the same speakers. Apple Music &amp; Spotify, side by side.</p></div><div class="tile "><div class="vis"><div class="screen "><img loading="lazy" src="images/puffs/g/09.webp" alt="Music controls"></div></div><p><b>Controls.</b> Play, skip, shuffle, repeat, and volume. Or just ask: “Hey Puff, play Debussy in the kitchen.”</p></div></div>
+</div></section>
+
+<section id="pk-cameras"><div class="w">
+  <p class="eyebrow">Cameras</p>
+  <h2>Your Nest cameras.<br>Right on your keys.</h2>
+  <p class="lede">Puffs works with Google Nest cameras through Google Home. When one spots a person or a car, the keychain wakes and plays a short clip with one line on what happened. Faces are checked on your Mac and never leave it.</p>
+  <div class="grid four"><div class="tile "><div class="vis"><div class="screen "><img loading="lazy" src="images/puffs/nest.webp" alt="A Nest camera alert, full screen"></div></div><p><b>Wakes up and shows you.</b> A short clip from your Nest camera plays full screen, with one line on what happened.</p></div><div class="tile "><div class="vis"><div class="screen "><img loading="lazy" src="images/puffs/g/10.webp" alt="The Alerts list with a camera alert"></div></div><p><b>Waits with your alerts.</b> Newest on top, and the thumbnail plays the clip. Tap it to see more.</p></div><div class="tile "><div class="vis"><div class="screen "><img loading="lazy" src="images/puffs/g/11.webp" alt="A camera card in Messages"></div></div><p><b>Says what happened.</b> Claude looks at the clip: a car pulling in, a UPS driver at the door. It never guesses who a person is.</p></div><div class="tile "><div class="vis"><div class="screen "><img loading="lazy" src="images/puffs/g/12.webp" alt="Telling Puffs that was you"></div></div><p><b>Just tell it.</b> Say “that’s us” and it learns, so it won’t alert you next time. No wake-ups at night.</p></div></div>
+  <p class="setup-note">Setup: Google’s Device Access for your Nest account, a one-time $5 fee paid to Google. Pictures come straight from the camera to your Mac.</p>
+</div></section>
+
+<section id="pk-new"><div class="w">
+  <p class="eyebrow">What’s new</p>
+  <h2>Feels like a phone.<br>Lasts like a watch.</h2>
+  <p class="lede">iOS-style screens that follow your finger, a haptic motor you can feel, and a screen that rests when you do.</p>
+  <div class="grid"><div class="tile "><div class="vis"><div class="big"><b>Haptics</b><span>tuned taps</span></div></div><p><b>Feel every tap.</b> A Haptics app to try and make patterns, and slider detents you can feel as they move.</p></div><div class="tile "><div class="vis"><div class="big"><b>Swipe</b><span>follows your finger</span></div></div><p><b>Pages follow your finger.</b> Drag right to go back with the last page sliding in underneath; short pages stretch and spring back.</p></div><div class="tile "><div class="vis"><div class="big"><b>Zzz</b><span>then a green dot</span></div></div><p><b>Rests when you do.</b> After a minute only the z’s show, then a small green dot. Press power once to rest it right away.</p></div><div class="tile "><div class="vis"><div class="big"><b>Turn</b><span>by turn</span></div></div><p><b>Talks like a call.</b> After each answer a chime plays, then it listens for you. It never listens over its own voice.</p></div><div class="tile "><div class="vis"><div class="big"><b>Off</b><span>until you press</span></div></div><p><b>Never listening on its own.</b> The mic opens only when you press, tap or hold the button.</p></div><div class="tile "><div class="vis"><div class="big"><b>iOS</b><span>Settings</span></div></div><p><b>Familiar Settings.</b> iOS-style lists, a Battery page, and a status bar whose battery fills with your charge.</p></div></div>
+</div></section>
     </div>
   </section>
 
@@ -295,7 +274,9 @@ Used about 65 feet of solid white oak which I milled down. No nails or screws (j
     document.getElementById('lb-close').focus();
   };
   const lbDots = dots(stage, document.getElementById('lb-dots'), 'Photo');
-  document.querySelectorAll('.feats').forEach(r => dots(r, r.nextElementSibling, 'Feature'));
+  document.querySelectorAll('.guide [data-go]').forEach(a => a.addEventListener('click', e => {
+    e.preventDefault(); document.getElementById(a.dataset.go).scrollIntoView({ behavior: 'smooth' });
+  }));
   const close = () => { lb.hidden = true; document.body.style.overflow = ''; last && last.focus(); };
   wood.addEventListener('click', e => { const c = e.target.closest('.card'); if (c) open(+c.dataset.i); });
   stage.addEventListener('scroll', () => { if (cur) count.textContent = (index() + 1) + ' of ' + cur.imgs.length; });
