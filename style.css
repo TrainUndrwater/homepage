@@ -160,3 +160,4 @@ footer { background:var(--soft); color:var(--muted); font-size:12px; padding:24p
   nav .link span { display:none; }
 }
 @media (prefers-reduced-motion: reduce) { * { animation:none !important; transition:none !important; } }
+@media (max-width:340px) { .pills { gap:4px; } .pills button { font-size:12px; padding:7px 9px; } }
