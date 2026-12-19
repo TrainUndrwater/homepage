@@ -197,8 +197,6 @@
 .pk-pills a { font-size:15px; border-radius:999px; padding:9px 16px; background:var(--soft); color:var(--ink); text-decoration:none; }
 .pk-pills a:hover { background:#e8e8ed; }
 /* Lighter text: headline-only tile captions */
-.guide .tile p { font-size:19px; }
-.guide .tile p b { font-weight:600; }
 /* Left-aligned halves */
 .guide .pk-top .hero, .guide .pk-top .mac { text-align:left; }
 .guide .pk-top .hero .lede, .guide .pk-top .mac .lede { margin-left:0; margin-right:0; }
