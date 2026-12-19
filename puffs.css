@@ -225,5 +225,5 @@
 @media (min-width:640px) {
   .guide { margin-top:0; }
   .guide .pk-top .desk { height:500px; }
-  .guide .pk-top .hero .dev { width:min(400px, 92%); margin:auto 0; padding-top:24px; }
+  .guide .pk-top .hero .dev { width:min(400px, 92%); margin:auto 0; padding:0; }
 }
