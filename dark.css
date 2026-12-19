@@ -1,0 +1,33 @@
+/* Dark mode: follows the device setting */
+@media (prefers-color-scheme: dark) {
+html { color-scheme:dark; }
+html, html[data-theme] { --ink:#f5f5f7; --muted:#a1a1a6; --soft:#1c1c1e; --line:#38383a; --red:#ff3b30; --bg:#000;
+  --accent:#a1a1a6; --chip:#f5f5f7; --acq-bg:#3a1512; --btn-bg:#f5f5f7; --btn-fg:#000; --btn-hover:#d2d2d7; }
+html body { background:#000; color:var(--ink); }
+html nav { background:rgba(0,0,0,.72); border-bottom-color:rgba(255,255,255,.1); }
+html .logo, html[data-theme] .logo { background:#f5f5f7; color:#000; }
+html nav .cta, html[data-theme] nav .cta { background:#f5f5f7; color:#000; }
+html .hero h1 { color:var(--red); }
+html .hero h1:hover { color:#f5f5f7; }
+html .pills button { background:var(--soft); color:var(--ink); }
+html .pills button:hover { background:#2c2c2e; }
+html .pills button[aria-selected="true"], html[data-theme] .pills button[aria-selected="true"] { background:var(--red); color:#fff; }
+html .btn.ghost, html[data-theme] .btn.ghost { background:var(--soft); color:var(--ink); }
+html .btn.ghost:hover { background:#2c2c2e; }
+html .xp .acq, html[data-theme] .xp .acq { background:var(--acq-bg); color:#ff6961; }
+html .card .ph { background:#2c2c2e; }
+html .dots button { background:#48484a; }
+html .dots button[aria-current="true"], html[data-theme] .dots button[aria-current="true"] { background:#f5f5f7; }
+html[data-theme] .feature { background:var(--soft); color:var(--ink); }
+/* Puffs guide block */
+html .guide { --ink:#f5f5f7; --muted:#a1a1a6; --soft:#1c1c1e; --line:#38383a; background:transparent; color:var(--ink); }
+html .guide .pk-top .hero { background:#1c1c1e; }
+html .guide .pk-top .dev { background:#1c1c1e; }
+html .guide .pk-top .dev .photo { mix-blend-mode:normal; border-radius:24px; }
+html .guide .pk-top .mac, html[data-theme] .guide .pk-top .mac { background:#000; box-shadow:inset 0 0 0 1px #2c2c2e; }
+html .guide h1, html .guide h2 { color:var(--ink); }
+html .guide .tile { background:#1c1c1e; }
+html .guide .screen, html .round { box-shadow:0 0 0 8px #2c2c2e, 0 0 0 10px #48484a, 0 18px 36px rgba(0,0,0,.5); }
+html .guide .pk-top .dev .photo { display:none; }
+html .guide .pk-top .dev .glass { position:relative; left:0; top:0; width:86%; margin:7%; box-shadow:0 0 0 12px #2c2c2e, 0 0 0 14px #48484a, 0 30px 60px rgba(0,0,0,.6); }
+}
