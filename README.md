@@ -7,3 +7,5 @@ Each section has its own URL (`/woodworking/`, `/development/`, `/professional/`
 ```
 python3 tools/sections.py
 ```
+
+`/puck/` is a short link that forwards to [the puck's guide](https://trainundrwater.github.io/puffs-keychain/guide.html).
