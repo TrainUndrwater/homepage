@@ -8,4 +8,4 @@ Each section has its own URL (`/woodworking/`, `/development/`, `/professional/`
 python3 tools/sections.py
 ```
 
-`/puffs/` is a short link that forwards to the [Puffs guide](https://trainundrwater.github.io/puffs-keychain/guide.html).
+`/puck/` is a short link that forwards to the [Puffs guide](https://trainundrwater.github.io/puffs-keychain/guide.html).
