@@ -226,12 +226,3 @@
   .guide .pk-top .desk { height:500px; }
   .guide .pk-top .hero .dev { width:min(400px, 92%); margin:auto 0; padding:0; }
 }
-
-/* the puck: Inside section */
-.guide .grid.two { grid-template-columns:1fr 1fr; }
-.guide .grid.two.pics { margin-bottom:20px; }
-.guide .pics .shot { margin:0; }
-.guide .grid.nums .tile { min-height:0; padding:30px 26px 26px; }
-.guide .grid.nums .tile .vis { margin-bottom:12px; }
-.guide .grid.nums .big b { white-space:nowrap; font-size:clamp(44px, 5vw, 64px); }
-@media (max-width:760px) { .guide .grid.two { grid-template-columns:1fr; } }
